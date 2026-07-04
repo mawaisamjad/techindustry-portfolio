@@ -251,9 +251,9 @@ export const siteConfig = {
     { name: "Nadeem Abbas", role: "Founder @ TechVenture", text: "He built our e-commerce website in 3 weeks. Sales increased by 40% in the first month. Best investment we made!", rating: 5 },
     { name: "Nawaal Fatima", role: "Owner @ Spice Garden", text: "Our food delivery app got 500+ downloads in the first week! Real-time tracking works perfectly. Highly recommend!", rating: 5 },
     { name: "Muneeba Asif", role: "Director @ PropFind", text: "He delivered both our website AND mobile app together. Saved us so much time and money. Outstanding quality!", rating: 5 },
-    { name: "Tooba Akhtar", role: "Founder @ FitPro", text: "Our fitness app has 300+ active users and a 4.8 star rating. The UI is beautiful and everything works flawlessly.", rating: 5 },
-    { name: "Noor Touqer", role: "CEO @ Digital Solutions", text: "Professional, responsive, and always on deadline. Awais turned our idea into a polished SaaS product we are proud of.", rating: 5 },
-    { name: "Rabiey Asif", role: "Product Manager @ InnovatePK", text: "Clean code, great communication, and excellent post-launch support. We will definitely work with him again on our next project.", rating: 5 },
+    { name: "Justin Rao", role: "Founder @ FitPro", text: "Our fitness app has 300+ active users and a 4.8 star rating. The UI is beautiful and everything works flawlessly.", rating: 5 },
+    { name: "Kristers", role: "CEO @ Digital Solutions", text: "Professional, responsive, and always on deadline. Awais turned our idea into a polished SaaS product we are proud of.", rating: 5 },
+    { name: "Zohaib Asif", role: "Product Manager @ InnovatePK", text: "Clean code, great communication, and excellent post-launch support. We will definitely work with him again on our next project.", rating: 5 },
   ],
   faq: [
     { q: "How long does a website take?", a: "1–4 weeks depending on complexity. Exact timeline given after discovery call." },
